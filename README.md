@@ -1,2 +1,15 @@
 # waters-edge-project-
-Final Project for JOUR352
+waters-edge-project/
+│
+├── index.html
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+├── images/
+│   
+│    
+│
+└── README.md
