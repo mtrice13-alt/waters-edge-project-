@@ -150,7 +150,7 @@
                 <div class="timeline-item">
                     <span class="timeline-year">2024</span>
                     <h3>Continued Legacy</h3>
-                    <p>He competed for a spot on the first-ever Olympic artistic swimming roster open to men. He was honored by the International Olympic Committee and World Aquatics to officially open the Olympic artistic swimming team free routine competition in Paris with the traditional three knocks.</p>
+                    <p>He competed for a spot on the first-ever Olympic artistic swimming roster open to men. He did not make it to the Paris Olympics though. He was honored by the International Olympic Committee and World Aquatics to officially open the Olympic artistic swimming team free routine competition in Paris with the traditional three knocks.</p>
                 </div>
 
             </div>
@@ -167,16 +167,15 @@
                 <div class="row g-4">
 
                     <div class="col-lg-6">
-                        <div class="chart-container">
+                        <div class="ratio ratio-16x9">
                             <h3>Chart One</h3>
 
                             
                             <iframe title="Notable dates for Bill May's career"
                                 src="https://datawrapper.dwcdn.net/Jb5ya/1/"
-                                width="100%"
-                                height="450"
-                                frameborder="0">
-                            </iframe>
+                                loading="lazy"
+                                height="450">
+                                </iframe>
 
                             <p class="source-note">
                                 Source: Created with Datawrapper.
@@ -185,14 +184,14 @@
                     </div>
 
                     <div class="col-lg-6">
-                        <div class="chart-container">
+                        <div class="ratio ratio-16x9">
                             <h3>Chart Two</h3>
 
                             <iframe title="Men's artistic swimming in the Olympics"
                                 src="https://datawrapper.dwcdn.net/viors/1/"
-                                width="100%"
-                                height="450"
-                                frameborder="0">
+                                loading="lazy
+                                height="450">
+                                
                             </iframe>
 
                             <p class="source-note">
@@ -275,7 +274,7 @@
         </div>
     </footer>
 
-=
+
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
 
   
